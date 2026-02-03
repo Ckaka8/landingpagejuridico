@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Escritório Jurídico | Defesa com Tecnologia e Transparência</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Configuração de cores personalizadas -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0d1b2a',
+            gold: '#d4af37'
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Fonte elegante (opcional, mas recomendada) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-navy">
+
+  <!-- HEADER -->
+  <header class="bg-navy text-white py-4 px-6 flex justify-between items-center shadow-md">
+    <div class="text-xl font-bold">Seu Escritório</div>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#inicio" class="hover:text-gold transition">Início</a>
+      <a href="#especialidades" class="hover:text-gold transition">Especialidades</a>
+      <a href="#sobre" class="hover:text-gold transition">Sobre</a>
+      <a href="#contato" class="hover:text-gold transition">Contato</a>
+    </nav>
+    <a href="https://wa.me/seunumero" target="_blank"
+       class="bg-gold text-navy font-semibold px-4 py-2 rounded-lg hover:bg-yellow-600 transition">
+      Falar com Especialista
+    </a>
+  </header>
+
+  <!-- DOBRA PRINCIPAL (Hero Section) -->
+  <section id="inicio" class="py-16 px-6 md:px-12 bg-gradient-to-b from-navy to-white">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
+      <div class="md:w-1/2 text-center md:text-left">
+        <h1 class="text-3xl md:text-4xl font-bold text-white leading-tight">
+          Defenda seus direitos com agilidade e transparência no TJCE.
+        </h1>
+        <p class="mt-4 text-gray-200 text-lg">
+          Especialistas em Direito Administrativo e Causas de Servidores Públicos com atendimento digital em todo o Ceará.
+        </p>
+        <a href="https://wa.me/seunumero" target="_blank"
+           class="mt-6 inline-block bg-gold text-navy font-bold px-6 py-3 rounded-lg hover:bg-yellow-600 transition">
+          Falar com Especialista
+        </a>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <!-- Substitua pela imagem real do advogado -->
+        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-80 md:h-96 flex items-center justify-center text-gray-500">
+          Foto Profissional
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS DE ATUAÇÃO -->
+  <section id="especialidades" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Áreas de Atuação</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-navy text-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">⚖️</div>
+          <h3 class="font-semibold text-lg">Defesa de Servidores</h3>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-navy text-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">📄</div>
+          <h3 class="font-semibold text-lg">Licitações</h3>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-navy text-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">📤</div>
+          <h3 class="font-semibold text-lg">Recursos Administrativos</h3>
+        </div>
+        <!-- Card 4 -->
+        <div class="bg-navy text-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">🔍</div>
+          <h3 class="font-semibold text-lg">Consultoria Preventiva</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAL TECNOLÓGICO -->
+  <section class="py-16 px-6 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Atendimento com Visual Law e IA</h2>
+      <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+        Utilizamos tecnologia de ponta para que suas petições sejam compreendidas mais rapidamente pelos juízes 
+        e para que você, cliente, entenda cada etapa do seu processo com clareza visual e linguagem acessível.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL E AUTORIDADE -->
+  <section id="sobre" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-10">
+      <div class="md:w-1/2">
+        <h2 class="text-2xl font-bold mb-4">Sobre o Advogado</h2>
+        <p class="text-gray-700 mb-4">
+          Dr. [Nome], inscrito na OAB/CE sob nº XXXXX, com especialização em Direito Administrativo e pós-graduação em Direito Público.
+          Mais de 10 anos defendendo servidores públicos no Ceará com ética, transparência e resultados.
+        </p>
+        <p class="text-gray-700">
+          Atuamos com processos digitais, prazos rigorosos e comunicação constante — tudo para garantir sua segurança jurídica.
+        </p>
+      </div>
+      <div class="md:w-1/2">
+        <h3 class="text-xl font-semibold mb-4">Depoimentos</h3>
+        <div class="bg-gray-100 p-4 rounded-lg mb-4 italic">
+          “Consegui minha reintegração graças à atuação estratégica do escritório. Me explicaram tudo passo a passo!”
+          <br><strong>— Maria S., professora estadual</strong>
+        </div>
+        <div class="bg-gray-100 p-4 rounded-lg italic">
+          “Resolvi uma licitação problemática em menos de 30 dias. Recomendo demais!”
+          <br><strong>— Carlos R., gestor municipal</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-6 bg-gray-50">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold text-center mb-8">Perguntas Frequentes</h2>
+      <div class="space-y-4">
+        <details class="bg-white p-4 rounded-lg shadow">
+          <summary class="font-semibold cursor-pointer">Como funciona o atendimento online?</summary>
+          <p class="mt-2 text-gray-700">Todas as etapas são feitas por videochamada, e-documentos e assinatura digital. Sem necessidade de deslocamento.</p>
+        </details>
+        <details class="bg-white p-4 rounded-lg shadow">
+          <summary class="font-semibold cursor-pointer">Quanto custa um processo?</summary>
+          <p class="mt-2 text-gray-700">Oferecemos orçamento gratuito e transparente após análise do seu caso. Sem surpresas.</p>
+        </details>
+        <details class="bg-white p-4 rounded-lg shadow">
+          <summary class="font-semibold cursor-pointer">Atuam em todo o Ceará?</summary>
+          <p class="mt-2 text-gray-700">Sim! Trabalhamos com processos digitais no TJCE e em tribunais administrativos de todo o estado.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer id="contato" class="bg-navy text-white py-10 px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-xl font-bold mb-4">Seu Escritório Jurídico</h3>
+        <p>Rua Exemplo, 123 – Centro<br>Fortaleza, CE<br>OAB/CE nº XXXXX</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Contato</h4>
+        <p>(85) 99999-9999<br>contato@escritorio.com.br</p>
+        <a href="https://wa.me/seunumero" target="_blank" class="mt-2 inline-block text-gold hover:underline">Enviar mensagem no WhatsApp</a>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Redes Sociais</h4>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-gold">LinkedIn</a>
+          <a href="#" class="hover:text-gold">Instagram</a>
+        </div>
+        <!-- Mapa opcional (embed do Google Maps) -->
+        <div class="mt-4 text-xs text-gray-300">📍 Veja nossa localização no mapa</div>
+      </div>
+    </div>
+    <div class="mt-10 text-center text-gray-400 text-sm">
+      &copy; 2026 Seu Escritório Jurídico. Todos os direitos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>
